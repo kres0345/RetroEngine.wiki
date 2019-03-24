@@ -3,7 +3,7 @@ A quick step-by-step guide to how to set up the RetroEngine development environm
 ## Prerequisites
 You are going to need DotNet Core
 
-#### [.Net Core 2.2](https://dotnet.microsoft.com/download)
+#### [.Net Core 2.2 SDK](https://dotnet.microsoft.com/download)
 - [Windows](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.105-windows-x64-installer)
 - [Linux](https://dotnet.microsoft.com/download/linux-package-manager/rhel/sdk-current)
 - [MacOS](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.105-macos-x64-installer)
