@@ -8,6 +8,8 @@ You are going to need DotNet Core
 - [Linux](https://dotnet.microsoft.com/download/linux-package-manager/rhel/sdk-current)
 - [MacOS](https://dotnet.microsoft.com/download/thank-you/dotnet-sdk-2.2.105-macos-x64-installer)
 
+## Set up
+
 - (Optional) Download Visual Studio Template.
 
 Sets up a quick project for you.
